@@ -12,6 +12,9 @@ FinTrack is a personal expense management system that helps users track daily in
 -Agile Board
 -Markdown
 ## Branching Strategy
+-main: stable code
+-feature branches: Income Management
+Allows users to add,edit,delete,and view their income details.
 -main:stable code
 -feature branches:Expense Management
 -Helps users record,update,update,delete,and track their daily expenses.
