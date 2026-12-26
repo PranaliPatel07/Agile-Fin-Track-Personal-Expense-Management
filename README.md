@@ -1,1 +1,13 @@
 # Agile-Fin-Track-Personal-Expense-Management
+## Project Description
+FinTrack is a personal expense management system that helps users track daily income and expenses,manage budgets, and monitor their spending easily.
+## Team Members
+-Pranali Patel  -Registratipon/login
+-Hetal Patel    -Income Management Feature
+-Kirti Patel    -Expense Management Feature
+-Divya Mahajan  - Monthly Budget Feature
+-Mokshada Thakare  - Expense Repository Feature
+## Tools Used
+-GitHub
+-Agile Board
+-Markdown
