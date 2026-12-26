@@ -2,7 +2,7 @@
 ## Project Description
 FinTrack is a personal expense management system that helps users track daily income and expenses,manage budgets, and monitor their spending easily.
 ## Team Members
--Pranali Patel  -Registratipon/login
+-Pranali Patel  -Registration/login
 -Hetal Patel    -Income Management Feature
 -Kirti Patel    -Expense Management Feature
 -Divya Mahajan  - Monthly Budget Feature
@@ -11,3 +11,7 @@ FinTrack is a personal expense management system that helps users track daily in
 -GitHub
 -Agile Board
 -Markdown
+## Branching Strategy
+-main: stable code
+-feature branches: Income Management
+Allows users to add,edit,delete,and view their income details.
