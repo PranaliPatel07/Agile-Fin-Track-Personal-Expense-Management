@@ -48,50 +48,50 @@ Allows users to add,edit,delete,and view their income details.
 
 8. Monitor System: As an admin, I want to monitor system activities so that I can manage the application properly.
 
-   ## Acceptance Criteria(Give-When-Then)
-1. User Registration
+   ## Acceptance Criteria(Given-When-Then)
+1) User Registration
 
     Given: User is on the registration page.
     When: User enters valid details and clicks Register.
     Then: The account should be created successfully.
 
-2. User Login
+2) User Login
 
     Given: User has a registered account.
     When: User enters a valid email and password.
     Then: User should log in successfully.
 
-3. Income Management
+3) Income Management
 
     Given: User is logged in.
     When: User enters income details and clicks Add Income.
     Then: Income details should be saved and displayed.
 
-4. Expense Management
+4) Expense Management
 
     Given: User is logged in.
     When: User adds, edits or deletes an expense.
     Then: Expense records should be updated accordingly.
 
-5. Budget Management
+5) Budget Management
 
     Given: User is logged in.
     When: User enters a monthly budget.
     Then: The budget should be saved successfully.
 
-6. View Reports
+6) View Reports
 
     Given: User has income and expense records.
     When: User opens the Reports section.
     Then: Financial reports should be displayed.
 
-7. Manage Users (Admin)
+7) Manage Users (Admin)
 
     Given: Admin is logged in.
     When: Admin opens User Management.
     Then: The list of registered users should be displayed.
 
-8. Monitor System (Admin)
+8) Monitor System (Admin)
 
     Given: Admin is logged in.
     When: Admin opens the admin dashboard.
