@@ -49,13 +49,13 @@ Allows users to add,edit,delete,and view their income details.
 8. Monitor System: As an admin, I want to monitor system activities so that I can manage the application properly.
 
    ## Acceptance Criteria(Give-When-Then)
-1). User Registration
+1. User Registration
 
     Given: User is on the registration page.
     When: User enters valid details and clicks Register.
     Then: The account should be created successfully.
 
-2). User Login
+2. User Login
 
     Given: User has a registered account.
     When: User enters a valid email and password.
